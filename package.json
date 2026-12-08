@@ -1,0 +1,25 @@
+{
+  "name": "work",
+  "version": "1.0.0",
+  "description": "",
+  "main": "colour.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sajidahmad9031-alt/sajid.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sajidahmad9031-alt/sajid/issues"
+  },
+  "homepage": "https://github.com/sajidahmad9031-alt/sajid#readme",
+  "dependencies": {
+    "chalk": "^6.0.1",
+    "express": "^5.3.0"
+  }
+}

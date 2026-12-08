@@ -13,4 +13,3 @@ console.log(typeof null);
 console.log("sajid")
 console.log(5 + "6");
 console.log(3 =="3")
-console.log(4 ===4On branch main)

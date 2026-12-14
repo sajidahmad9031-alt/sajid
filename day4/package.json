@@ -1,5 +1,7 @@
 
 {
+  "name": "report-card",
+  "version": "1.0.0",
   "scripts": {
     "start": "node report-card.js",
     "test": "node --test"

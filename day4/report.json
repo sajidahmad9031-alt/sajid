@@ -1,0 +1,60 @@
+{
+  "createdOn": "2026-12-14",
+  "results": [
+    {
+      "rank": 1,
+      "name": "Neha",
+      "total": 278,
+      "average": 92.67,
+      "grade": "A"
+    },
+    {
+      "rank": 2,
+      "name": "Asha",
+      "total": 259,
+      "average": 86.33,
+      "grade": "B"
+    },
+    {
+      "rank": 3,
+      "name": "Priya",
+      "total": 251,
+      "average": 83.67,
+      "grade": "B"
+    },
+    {
+      "rank": 4,
+      "name": "Ravi",
+      "total": 193,
+      "average": 64.33,
+      "grade": "C"
+    },
+    {
+      "rank": 5,
+      "name": "Arjun",
+      "total": 158,
+      "average": 52.67,
+      "grade": "D"
+    }
+  ],
+  "subjects": [
+    {
+      "subject": "maths",
+      "topper": "Neha",
+      "topMarks": 95,
+      "classAverage": 74.2
+    },
+    {
+      "subject": "science",
+      "topper": "Asha",
+      "topMarks": 92,
+      "classAverage": 77.6
+    },
+    {
+      "subject": "english",
+      "topper": "Neha",
+      "topMarks": 94,
+      "classAverage": 76
+    }
+  ]
+}

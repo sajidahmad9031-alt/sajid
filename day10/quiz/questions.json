@@ -1,0 +1,47 @@
+[
+  {
+    "q": "What is Node.js?",
+    "options": [
+      "A database",
+      "A JavaScript runtime",
+      "A programming language"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which command starts a Node.js file?",
+    "options": [
+      "node app.js",
+      "npm install",
+      "git push"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "What does JSON stand for?",
+    "options": [
+      "Java Source Object Network",
+      "JavaScript Object Notation",
+      "Joined System Object Name"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which keyword declares a constant?",
+    "options": [
+      "var",
+      "let",
+      "const"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which method waits for multiple promises?",
+    "options": [
+      "Promise.all()",
+      "Array.sort()",
+      "console.log()"
+    ],
+    "answer": 0
+  }
+]

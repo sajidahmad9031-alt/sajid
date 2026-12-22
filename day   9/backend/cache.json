@@ -1,0 +1,52 @@
+{
+  "pune-celsius": {
+    "data": {
+      "city": "Pune",
+      "country": "India",
+      "temp": 27.4,
+      "wind": 3.1,
+      "sky": "Cloudy"
+    },
+    "savedAt": 1797919355099
+  },
+  "delhi-celsius": {
+    "data": {
+      "city": "Delhi",
+      "country": "India",
+      "temp": 20,
+      "wind": 2.2,
+      "sky": "Clear sky"
+    },
+    "savedAt": 1797919265864
+  },
+  "mumbai-celsius": {
+    "data": {
+      "city": "Mumbai",
+      "country": "India",
+      "temp": 30.4,
+      "wind": 1.5,
+      "sky": "Cloudy"
+    },
+    "savedAt": 1797919631688
+  },
+  "gopalganj-celsius": {
+    "data": {
+      "city": "Gopālganj",
+      "country": "India",
+      "temp": 19.9,
+      "wind": 5.6,
+      "sky": "Cloudy"
+    },
+    "savedAt": 1797919421198
+  },
+  "siwan-celsius": {
+    "data": {
+      "city": "Siwān",
+      "country": "India",
+      "temp": 19.8,
+      "wind": 4.3,
+      "sky": "Cloudy"
+    },
+    "savedAt": 1797919438670
+  }
+}

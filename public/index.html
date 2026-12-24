@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartSpend</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>SmartSpend</h1>
+        <select id="monthSelect" aria-label="Choose month"></select>
+      </header>
+
+      <section class="card stats">
+        <div>
+          <span class="label">Total</span>
+          <strong id="totalAmount">₹0.00</strong>
+        </div>
+        <div>
+          <span class="label">Expenses</span>
+          <strong id="expenseCount">0</strong>
+        </div>
+        <div>
+          <span class="label">Month before</span>
+          <strong id="monthChange">—</strong>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-head">
+          <h2>Where does the money go?</h2>
+          <button id="clearFilter" class="link-btn" hidden>Show all</button>
+        </div>
+        <div id="bars" class="bars"></div>
+      </section>
+
+      <section class="card">
+        <h2>Test the brain</h2>
+        <input id="guessInput" type="text" placeholder="uber to the airport" />
+        <p id="guessOutput" class="muted">Type an expense to test the classifier.</p>
+      </section>
+
+      <section class="card">
+        <h2>Expenses</h2>
+        <div id="expenseList" class="expense-list"></div>
+      </section>
+    </main>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

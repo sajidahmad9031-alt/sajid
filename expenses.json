@@ -1,0 +1,1114 @@
+[
+  {
+    "date": "2026-12-19",
+    "text": "Chai and samosa",
+    "amount": 4500,
+    "category": "Food",
+    "confirmed": true
+  },
+  {
+    "date": "2026-11-01",
+    "text": "Ice cream",
+    "amount": 50500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-01",
+    "text": "Ice cream",
+    "amount": 50500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-02",
+    "text": "Bus ticket Pune",
+    "amount": 18500,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-03",
+    "text": "Pizza dinner",
+    "amount": 24500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-03",
+    "text": "Vegetables market",
+    "amount": 51500,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-04",
+    "text": "Amazon order #3573",
+    "amount": 134500,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-11-04",
+    "text": "Flipkart order shoes",
+    "amount": 202000,
+
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-11-01",
+    "text": "Ice cream",
+    "amount": 50500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-02",
+    "text": "Bus ticket Pune",
+    "amount": 18500,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-03",
+    "text": "Pizza dinner",
+    "amount": 24500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-03",
+    "text": "Vegetables market",
+    "amount": 51500,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-04",
+    "text": "Amazon order #3573",
+    "amount": 134500,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-11-04",
+    "text": "Flipkart order shoes",
+    "amount": 202000,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-11-04",
+    "text": "Spotify monthly",
+    "amount": 34050,
+    "category": "Fun"
+  },
+  {
+    "date": "2026-11-05",
+    "text": "Bowling with friends",
+    "amount": 65500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-05",
+    "text": "Ice cream",
+    "amount": 38500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-06",
+    "text": "Bus ticket Pune",
+    "amount": 13000,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-06",
+    "text": "Gym monthly",
+    "amount": 27500,
+    "category": "Health"
+  },
+  {
+    "date": "2026-11-07",
+    "text": "Office canteen lunch",
+    "amount": 15000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-08",
+    "text": "Bakery cake",
+    "amount": 38000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-08",
+    "text": "Metro card recharge",
+    "amount": 19500,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-08",
+    "text": "Pizza dinner",
+    "amount": 42000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-09",
+    "text": "Chai and samosa",
+    "amount": 4500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-09",
+    "text": "Chai and samosa",
+    "amount": 4500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-11",
+    "text": "Uber ride #4092",
+    "amount": 79500,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-13",
+    "text": "Blinkit groceries order",
+    "amount": 73050,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-13",
+    "text": "Ice cream",
+    "amount": 27000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-13",
+    "text": "Netflix monthly",
+    "amount": 20500,
+    "category": "Fun"
+  },
+  {
+    "date": "2026-11-14",
+    "text": "Blinkit groceries order",
+    "amount": 88500,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-14",
+    "text": "Bus ticket Pune",
+    "amount": 66000,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-14",
+    "text": "Gym monthly",
+    "amount": 57050,
+    "category": "Health"
+  },
+  {
+    "date": "2026-11-15",
+    "text": "Movie ticket",
+    "amount": 30550,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-15",
+    "text": "Uber ride #7750",
+    "amount": 49550,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-16",
+    "text": "Cricket ground booking",
+    "amount": 55550,
+    "category": "Fun"
+  },
+  {
+    "date": "2026-11-17",
+    "text": "Amazon order #2726",
+    "amount": 81550,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-11-17",
+    "text": "Hotel Annapurna lunch",
+    "amount": 23550,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-18",
+    "text": "Apollo pharmacy",
+    "amount": 38050,
+    "category": "Health"
+  },
+  {
+    "date": "2026-11-19",
+    "text": "Hotel Annapurna lunch",
+    "amount": 26500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-19",
+    "text": "Vegetables market",
+    "amount": 27500,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-19",
+    "text": "Vegetables market",
+    "amount": 80500,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-20",
+    "text": "Mobile recharge Jio",
+    "amount": 57000,
+    "category": "Bills"
+  },
+  {
+    "date": "2026-11-20",
+    "text": "Uber ride",
+    "amount": 33550,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-22",
+    "text": "Chai and samosa",
+    "amount": 13500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-23",
+    "text": "Ice cream",
+    "amount": 18500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-23",
+    "text": "Rice, 5 kg",
+    "amount": 59000,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-24",
+    "text": "Cricket ground booking",
+    "amount": 29500,
+    "category": "Fun"
+  },
+  {
+    "date": "2026-11-24",
+    "text": "Rapido bike ride",
+    "amount": 15050,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-25",
+    "text": "Auto rickshaw",
+    "amount": 30550,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-25",
+    "text": "Myntra shirt",
+    "amount": 219500,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-11-25",
+    "text": "Pizza dinner",
+    "amount": 21000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-26",
+    "text": "DMart groceries",
+    "amount": 123000,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-27",
+    "text": "Chai and samosa",
+    "amount": 22550,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-27",
+    "text": "Netflix monthly",
+    "amount": 24000,
+    "category": "Fun"
+  },
+  {
+    "date": "2026-11-28",
+    "text": "Apollo pharmacy",
+    "amount": 79050,
+    "category": "Health"
+  },
+  {
+    "date": "2026-12-01",
+    "text": "Bowling with friends",
+    "amount": 25500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-01",
+    "text": "IRCTC train ticket",
+    "amount": 55550,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-01",
+    "text": "Medicine tablets",
+    "amount": 18050,
+    "category": "Health"
+  },
+  {
+    "date": "2026-12-02",
+    "text": "IRCTC train ticket",
+    "amount": 60050,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-03",
+    "text": "Chai and samosa",
+    "amount": 18500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-03",
+    "text": "Idli breakfast",
+    "amount": 53550,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-03",
+    "text": "Netflix monthly",
+    "amount": 37050,
+    "category": "Fun"
+  },
+  {
+    "date": "2026-12-03",
+    "text": "Zomato order #9655",
+    "amount": 33050,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-04",
+    "text": "Zomato order #3129",
+    "amount": 37000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-05",
+    "text": "Chai and samosa",
+    "amount": 36500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-05",
+    "text": "Gas cylinder",
+    "amount": 53500,
+    "category": "Bills"
+  },
+  {
+    "date": "2026-12-05",
+    "text": "Ice cream",
+    "amount": 48000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-05",
+    "text": "Laptop bag, black",
+    "amount": 129900,
+    "category": "Other"
+  },
+  {
+    "date": "2026-12-06",
+    "text": "Amazon headphones",
+    "amount": 121500,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-12-06",
+    "text": "Medicine tablets",
+    "amount": 68500,
+    "category": "Health"
+  },
+  {
+    "date": "2026-12-07",
+    "text": "Hotel Annapurna lunch",
+    "amount": 13550,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-08",
+    "text": "Flipkart order shoes",
+    "amount": 58500,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Bakery cake",
+    "amount": 23550,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Hotel Annapurna lunch",
+    "amount": 18500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Hotel Annapurna lunch",
+    "amount": 44500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "Movie ticket",
+    "amount": 38050,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "Ola cab",
+    "amount": 19000,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "Uber ride #6141",
+    "amount": 21000,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-11",
+    "text": "Hotel Annapurna lunch",
+    "amount": 49500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-12",
+    "text": "Big Basket order",
+    "amount": 54550,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-12-12",
+    "text": "Cafe coffee with friends",
+    "amount": 16500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-14",
+    "text": "IRCTC train ticket",
+    "amount": 10500,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-15",
+    "text": "Ice cream",
+    "amount": 55500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "Myntra shirt",
+    "amount": 176000,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "Water bill",
+    "amount": 115000,
+    "category": "Bills"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Amazon headphones",
+    "amount": 122500,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Amazon order",
+    "amount": 169550,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Ice cream",
+    "amount": 23000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Amazon order #4309",
+    "amount": 96550,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Movie ticket",
+    "amount": 35000,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-19",
+    "text": "Chai and samosa",
+    "amount": 4500,
+    "category": "Food",
+    "confirmed": true
+  },
+  {
+    "date": "2026-12-19",
+    "text": "Pani puri",
+    "amount": 6000,
+    "category": "Other"
+  },
+  {
+    "date": "2026-12-19",
+    "text": "Pani puri",
+    "amount": 6000,
+    "category": "Food",
+    "confirmed": true
+  },
+  {
+    "date": "2026-12-19",
+    "text": "Pani puri party",
+    "amount": 24000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-19",
+    "text": "Uber to the airport",
+    "amount": 62000,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-20",
+    "text": "Society maintenance",
+    "amount": 185000,
+    "category": "Bills",
+    "confirmed": true
+  },
+  {
+    "date": "2026-12-20",
+    "text": "Electricity bill",
+    "amount": 142000,
+    "category": "Bills",
+    "confirmed": true
+  },
+  {
+    "date": "2026-12-20",
+    "text": "Rice, 5 kg",
+    "amount": 59000,
+    "category": "Groceries",
+    "confirmed": true
+  },
+  {
+    "date": "2026-12-21",
+    "text": "Swiggy order #4821",
+    "amount": 32500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-21",
+    "text": "Metro card recharge",
+    "amount": 20000,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-22",
+    "text": "Book store",
+    "amount": 75000,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-12-22",
+    "text": "Doctor visit",
+    "amount": 80000,
+    "category": "Health"
+  },
+  {
+    "date": "2026-12-22",
+    "text": "Bowling with friends",
+    "amount": 54000,
+    "category": "Fun"
+  },
+  {
+    "date": "2026-12-23",
+    "text": "Blinkit groceries order",
+    "amount": 64050,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-12-23",
+    "text": "Broadband fiber bill",
+    "amount": 99900,
+    "category": "Bills",
+    "confirmed": true
+  },
+  {
+    "date": "2026-12-24",
+    "text": "Cafe coffee with friends",
+    "amount": 21000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-24",
+    "text": "Auto rickshaw",
+    "amount": 14500,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-24",
+    "text": "Pharmacy tablets",
+    "amount": 31500,
+    "category": "Health"
+  },
+  {
+    "date": "2026-11-04",
+    "text": "Spotify monthly",
+    "amount": 34050,
+    "category": "Fun"
+  },
+  {
+    "date": "2026-11-05",
+    "text": "Bowling with friends",
+    "amount": 65500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-05",
+    "text": "Ice cream",
+    "amount": 38500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-06",
+    "text": "Bus ticket Pune",
+    "amount": 13000,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-06",
+    "text": "Gym monthly",
+    "amount": 27500,
+    "category": "Health"
+  },
+  {
+    "date": "2026-11-07",
+    "text": "Office canteen lunch",
+    "amount": 15000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-08",
+    "text": "Bakery cake",
+    "amount": 38000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-08",
+    "text": "Metro card recharge",
+    "amount": 19500,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-08",
+    "text": "Pizza dinner",
+    "amount": 42000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-09",
+    "text": "Chai and samosa",
+    "amount": 4500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-09",
+    "text": "Chai and samosa",
+    "amount": 4500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-11",
+    "text": "Uber ride #4092",
+    "amount": 79500,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-13",
+    "text": "Blinkit groceries order",
+    "amount": 73050,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-13",
+    "text": "Ice cream",
+    "amount": 27000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-13",
+    "text": "Netflix monthly",
+    "amount": 20500,
+    "category": "Fun"
+  },
+  {
+    "date": "2026-11-14",
+    "text": "Blinkit groceries order",
+    "amount": 88500,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-14",
+    "text": "Bus ticket Pune",
+    "amount": 66000,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-14",
+    "text": "Gym monthly",
+    "amount": 57050,
+    "category": "Health"
+  },
+  {
+    "date": "2026-11-15",
+    "text": "Movie ticket",
+    "amount": 30550,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-15",
+    "text": "Uber ride #7750",
+    "amount": 49550,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-16",
+    "text": "Cricket ground booking",
+    "amount": 55550,
+    "category": "Fun"
+  },
+  {
+    "date": "2026-11-17",
+    "text": "Amazon order #2726",
+    "amount": 81550,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-11-17",
+    "text": "Hotel Annapurna lunch",
+    "amount": 23550,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-18",
+    "text": "Apollo pharmacy",
+    "amount": 38050,
+    "category": "Health"
+  },
+  {
+    "date": "2026-11-19",
+    "text": "Hotel Annapurna lunch",
+    "amount": 26500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-19",
+    "text": "Vegetables market",
+    "amount": 27500,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-19",
+    "text": "Vegetables market",
+    "amount": 80500,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-20",
+    "text": "Mobile recharge Jio",
+    "amount": 57000,
+    "category": "Bills"
+  },
+  {
+    "date": "2026-11-20",
+    "text": "Uber ride",
+    "amount": 33550,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-22",
+    "text": "Chai and samosa",
+    "amount": 13500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-23",
+    "text": "Ice cream",
+    "amount": 18500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-23",
+    "text": "Rice, 5 kg",
+    "amount": 59000,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-24",
+    "text": "Cricket ground booking",
+    "amount": 29500,
+    "category": "Fun"
+  },
+  {
+    "date": "2026-11-24",
+    "text": "Rapido bike ride",
+    "amount": 15050,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-25",
+    "text": "Auto rickshaw",
+    "amount": 30550,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-11-25",
+    "text": "Myntra shirt",
+    "amount": 219500,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-11-25",
+    "text": "Pizza dinner",
+    "amount": 21000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-26",
+    "text": "DMart groceries",
+    "amount": 123000,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-11-27",
+    "text": "Chai and samosa",
+    "amount": 22550,
+    "category": "Food"
+  },
+  {
+    "date": "2026-11-27",
+    "text": "Netflix monthly",
+    "amount": 24000,
+    "category": "Fun"
+  },
+  {
+    "date": "2026-11-28",
+    "text": "Apollo pharmacy",
+    "amount": 79050,
+    "category": "Health"
+  },
+  {
+    "date": "2026-12-01",
+    "text": "Bowling with friends",
+    "amount": 25500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-01",
+    "text": "IRCTC train ticket",
+    "amount": 55550,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-01",
+    "text": "Medicine tablets",
+    "amount": 18050,
+    "category": "Health"
+  },
+  {
+    "date": "2026-12-02",
+    "text": "IRCTC train ticket",
+    "amount": 60050,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-03",
+    "text": "Chai and samosa",
+    "amount": 18500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-03",
+    "text": "Idli breakfast",
+    "amount": 53550,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-03",
+    "text": "Netflix monthly",
+    "amount": 37050,
+    "category": "Fun"
+  },
+  {
+    "date": "2026-12-03",
+    "text": "Zomato order #9655",
+    "amount": 33050,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-04",
+    "text": "Zomato order #3129",
+    "amount": 37000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-05",
+    "text": "Chai and samosa",
+    "amount": 36500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-05",
+    "text": "Gas cylinder",
+    "amount": 53500,
+    "category": "Bills"
+  },
+  {
+    "date": "2026-12-05",
+    "text": "Ice cream",
+    "amount": 48000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-05",
+    "text": "Laptop bag, black",
+    "amount": 129900,
+    "category": "Other"
+  },
+  {
+    "date": "2026-12-06",
+    "text": "Amazon headphones",
+    "amount": 121500,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-12-06",
+    "text": "Medicine tablets",
+    "amount": 68500,
+    "category": "Health"
+  },
+  {
+    "date": "2026-12-07",
+    "text": "Hotel Annapurna lunch",
+    "amount": 13550,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-08",
+    "text": "Flipkart order shoes",
+    "amount": 58500,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Bakery cake",
+    "amount": 23550,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Hotel Annapurna lunch",
+    "amount": 18500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Hotel Annapurna lunch",
+    "amount": 44500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "Movie ticket",
+    "amount": 38050,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "Ola cab",
+    "amount": 19000,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "Uber ride #6141",
+    "amount": 21000,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-11",
+    "text": "Hotel Annapurna lunch",
+    "amount": 49500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-12",
+    "text": "Big Basket order",
+    "amount": 54550,
+    "category": "Groceries"
+  },
+  {
+    "date": "2026-12-12",
+    "text": "Cafe coffee with friends",
+    "amount": 16500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-14",
+    "text": "IRCTC train ticket",
+    "amount": 10500,
+    "category": "Travel"
+  },
+  {
+    "date": "2026-12-15",
+    "text": "Ice cream",
+    "amount": 55500,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "Myntra shirt",
+    "amount": 176000,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "Water bill",
+    "amount": 115000,
+    "category": "Bills"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Amazon headphones",
+    "amount": 122500,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Amazon order",
+    "amount": 169550,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Ice cream",
+    "amount": 23000,
+    "category": "Food"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Amazon order #4309",
+    "amount": 96550,
+    "category": "Shopping"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Movie ticket",
+    "amount": 35000,
+    "category": "Travel"
+  }
+]
